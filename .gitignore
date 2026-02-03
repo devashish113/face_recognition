@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+models/*.caffemodel
+models/*.pkl
+data/known/*/
+data/unknown/*/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# Keep directory structure
+!data/known/.gitkeep
+!data/unknown/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
